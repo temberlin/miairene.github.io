@@ -1,10 +1,10 @@
 ---
 title: Trailers
-card_pic: 'mwa_01.jpg'
+card_pic: 'mwa_1.jpg'
 images:
-    - 'mwa_02.jpg'
-    - 'mwa_01.jpg'
-    - 'mwa_03.jpg'
+    - 'mwa_2.jpg'
+    - 'mwa_1.jpg'
+    - 'mwa_3.jpg'
 order: 666
 watch_link: 'https://mwatrailers.com/'
 ---
