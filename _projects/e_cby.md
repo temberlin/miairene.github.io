@@ -11,7 +11,7 @@ watch_link: 'https://boneyard.camp/'
 
 Multimedia festival livestreamed annually.
 
-Live visuals ANYWHEREBUTHERE!, Shifting Perspectives, DJ Re:Code, Ryan Leahan 2026
+Live in NYC visuals ANYWHEREBUTHERE!, Shifting Perspectives, DJ Re:Code, Ryan Leahan 2026
 
 Visuals <a href="https://www.youtube.com/watch?v=k1jsk_8yn9Q">'Alexander Panos'</a> 2025
 
