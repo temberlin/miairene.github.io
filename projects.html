@@ -4,6 +4,43 @@ id: Projects
 layout: default
 ---
 
+<style>
+    .credits {
+        text-align: center;
+        margin-top: 2em;
+    }
+
+    .credits-holder {
+        display: flex;
+        justify-content: center;
+    }
+
+    .credits-holder td, .credits-holder th {
+        width: 20em;
+        padding: 0.2em 1em 0.2em 1em;
+    }
+
+    .credits-holder tr :nth-child(1) {
+        text-align: left;
+        width: 10%;
+    }
+
+    .credits-holder tr :nth-child(2) {
+        width: 50%;
+    }
+
+    .credits-holder tr :nth-child(3) {
+        width: 40%;
+    }
+
+    .credits-holder {
+        text-align: left;
+    }
+
+    h1 {
+        font-size: 1.2em;
+    }
+</style>
 <main>
     <div class="card-deck">
         {% for project in site.projects %}
