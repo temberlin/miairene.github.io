@@ -2,9 +2,9 @@
 title: thatcherblackwood
 card_pic: 'thatcher_1.jpg'
 images:
-    - 'thatcher_2.png'
+    - 'thatcher_2.jpg'
     - 'thatcher_1.jpg'
-    - 'thatcher_3.png'
+    - 'thatcher_3.jpg'
 order: 666
 watch_link: 'https://www.youtube.com/watch?v=MMt7erVRpK0'
 ---
