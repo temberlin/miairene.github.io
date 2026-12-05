@@ -9,9 +9,9 @@ order: 666
 watch_link: 'https://www.youtube.com/watch?v=MMt7erVRpK0'
 ---
 
-Music video <a href="https://www.youtube.com/watch?v=MMt7erVRpK0">'hosanna'</a>
+Music video <a href="https://www.youtube.com/watch?v=MMt7erVRpK0">'hosanna'</a> 2026.
 
-Trailer <a href="https://www.youtube.com/watch?v=R5Eh5voAUBs">'basalt'</a>
+Trailer <a href="https://www.youtube.com/watch?v=R5Eh5voAUBs">'basalt'</a> 2024.
 
 Learn more about the process for hosanna <a href="https://www.youtube.com/watch?v=teMV0xic_eM&list=PLAIEppxKMhCc">here!</a>
 
