@@ -1,10 +1,10 @@
 ---
 title: thatcherblackwood
-card_pic: 'corefish_1.jpg'
+card_pic: 'thatcher_1.jpg'
 images:
-    - 'kite1.png'
-    - 'corefish_1.jpg'
-    - 'kite3.png'
+    - 'thatcher_2.png'
+    - 'thatcher_1.jpg'
+    - 'thatcher_3.png'
 order: 666
 watch_link: 'https://www.youtube.com/watch?v=MMt7erVRpK0'
 ---
